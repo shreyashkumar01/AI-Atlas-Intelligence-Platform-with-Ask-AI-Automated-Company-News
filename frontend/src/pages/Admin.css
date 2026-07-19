@@ -1,0 +1,69 @@
+.admin-page { max-width: 900px; margin: 0 auto; }
+.admin-login-page { max-width: 340px; margin: 60px auto; }
+.admin-login-form { display: flex; flex-direction: column; gap: 8px; }
+.admin-page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.admin-section { margin-bottom: 40px; }
+
+.discovery-form { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+.discovery-form input { flex: 1; min-width: 160px; padding: 8px; border-radius: 6px; border: 1px solid var(--border, #2a2e38); background: var(--panel, #171a21); color: var(--text, #e6e8ee); }
+
+.status-log { background: #10131a; border: 1px solid var(--border, #2a2e38); border-radius: 8px; padding: 10px; margin-bottom: 12px; font-family: monospace; font-size: 12px; max-height: 140px; overflow-y: auto; }
+.status-log-line { color: var(--muted, #9aa1ae); margin-bottom: 2px; }
+
+.candidate-filter-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 13px; }
+
+.candidate-card { border: 1px solid var(--border, #2a2e38); border-radius: 10px; padding: 14px; margin-bottom: 12px; background: var(--panel, #171a21); }
+.candidate-card-header { display: flex; justify-content: space-between; align-items: center; }
+.candidate-card-header h4 { margin: 0; }
+.candidate-meta { font-size: 13px; color: var(--muted, #9aa1ae); margin: 6px 0; }
+.candidate-status-line { font-size: 13px; color: var(--muted, #9aa1ae); }
+.candidate-actions { display: flex; gap: 8px; margin-top: 10px; }
+
+.confidence-badge { padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.confidence-badge.confidence-high { background: rgba(76,175,130,0.15); color: #4caf82; }
+.confidence-badge.confidence-med { background: rgba(217,154,61,0.15); color: #d99a3d; }
+.confidence-badge.confidence-low { background: rgba(224,92,92,0.15); color: #e05c5c; }
+
+.confidence-bar-track { height: 5px; border-radius: 3px; background: #232838; margin-top: 8px; overflow: hidden; }
+.confidence-bar-fill { height: 100%; border-radius: 3px; }
+.confidence-bar-fill.confidence-high { background: #4caf82; }
+.confidence-bar-fill.confidence-med { background: #d99a3d; }
+.confidence-bar-fill.confidence-low { background: #e05c5c; }
+
+.warning-line { color: #d99a3d; font-size: 13px; display: block; margin: 6px 0; }
+.evidence-list { margin: 10px 0; font-size: 13px; }
+.evidence-link { display: block; margin: 4px 0; }
+
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  display: flex; align-items: center; justify-content: center; z-index: 100;
+}
+.modal-content {
+  background: var(--panel, #171a21); border: 1px solid var(--border, #2a2e38);
+  border-radius: 10px; padding: 20px; width: 420px; max-width: 90vw;
+}
+.modal-hint { font-size: 13px; color: var(--muted, #9aa1ae); margin-bottom: 14px; }
+.modal-field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; font-size: 13px; }
+.modal-field input { padding: 7px; border-radius: 6px; border: 1px solid var(--border, #2a2e38); background: #10131a; color: var(--text, #e6e8ee); }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+
+.manual-form { display: flex; flex-direction: column; gap: 8px; max-width: 400px; }
+.manual-form input { padding: 8px; border-radius: 6px; border: 1px solid var(--border, #2a2e38); background: var(--panel, #171a21); color: var(--text, #e6e8ee); }
+.manual-form-actions { display: flex; gap: 8px; }
+.status-note { color: var(--muted, #9aa1ae); font-size: 13px; }
+
+.companies-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.companies-table th, .companies-table td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border, #2a2e38); }
+
+.btn-primary, .btn-secondary, .btn-danger {
+  padding: 8px 14px; border-radius: 6px; border: none; cursor: pointer; font-size: 13px;
+}
+.btn-primary { background: #5b8cff; color: white; }
+.btn-secondary { background: transparent; border: 1px solid var(--border, #2a2e38); color: var(--text, #e6e8ee); }
+.btn-danger { background: #e05c5c; color: white; }
+.btn-primary:disabled, .btn-secondary:disabled, .btn-danger:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.error-text { color: #e05c5c; font-size: 13px; }
+.empty-state-card { text-align: center; padding: 20px; border: 1px dashed var(--border, #2a2e38); border-radius: 8px; color: var(--muted, #9aa1ae); }
+.empty-title { font-weight: 600; margin: 0; }
+.empty-subtitle { font-size: 13px; margin: 4px 0 0 0; }
